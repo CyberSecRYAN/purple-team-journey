@@ -1,39 +1,13 @@
-# Cybersecurity Projects
+# Practice Project Plans
 
-This folder contains practical cybersecurity projects focused on Python scripting, log analysis, SOC workflows, detection logic, automation, and technical documentation.
+These are plans, not completed projects.
 
-## Project Focus Areas
+| Project | What will count as done |
+| --- | --- |
+| Python authentication log counter | I write a small script from a blank file, verify the counts against five synthetic lines, and document how I handled one malformed line. |
+| Wireshark DNS walkthrough | I document a query and response from a personal lab capture and explain what the packet evidence shows. |
+| Linux permissions checklist | I explain and verify the effect of a permission change on a test file in a local lab. |
 
-* Python log analysis
-* Security automation
-* SOC alert triage
-* Threat detection concepts
-* Linux and Windows security fundamentals
-* Network analysis
-* Incident response documentation
-* Blue-team and purple-team practice
+The [AI-assisted OpenSSH parser](https://github.com/CyberSecRYAN/python-log-analyzer) is a study reference. It is not the self-written Python project above.
 
-## Project Format
-
-Each project will include:
-
-* Project overview
-* Skills demonstrated
-* Tools used
-* Setup steps
-* How it works
-* Screenshots when available
-* Lessons learned
-* Future improvements
-
-## Planned Projects
-
-* Python Log Analyzer
-* Wireshark Packet Analysis Lab
-* Linux Hardening Checklist
-* Basic Incident Response Notes
-* Active Directory Home Lab Notes
-
-## Current Status
-
-This section is being built as part of my hands-on cybersecurity learning portfolio.
+[Back to the journal](../README.md)
