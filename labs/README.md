@@ -1,30 +1,14 @@
-# Cybersecurity Labs
+# Defensive Lab Write-up Template
 
-This folder contains hands-on cybersecurity labs focused on SOC analysis, blue-team fundamentals, networking, Linux, log analysis, and threat detection.
+This page is a template, not a completed lab. Use a personal lab and synthetic or approved training data.
 
-## Lab Focus Areas
+1. **Question:** What am I trying to find out?
+2. **Environment:** What tools and sample data did I use?
+3. **Evidence:** What did I observe? Include a short, sanitized example.
+4. **Interpretation:** What does the evidence support, and what else could explain it?
+5. **Next step:** What would I check before resolving or escalating?
+6. **Lesson:** What would I do differently next time?
 
-* SOC alert triage
-* Wireshark packet analysis
-* Linux command line practice
-* Log analysis
-* Network troubleshooting
-* MITRE ATT&CK mapping
-* Incident response documentation
-* Security tool practice
+Do not publish workplace logs, private identifiers, credentials, or patient data.
 
-## Lab Format
-
-Each lab will include:
-
-* Objective
-* Tools used
-* Scenario
-* Steps performed
-* Findings
-* Lessons learned
-* Screenshots when available
-
-## Current Status
-
-This section is being built as part of my cybersecurity learning journey.
+[Back to the journal](../README.md)
